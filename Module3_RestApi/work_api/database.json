@@ -1,0 +1,153 @@
+{
+  "users": [
+    {
+      "fullname": "customer",
+      "email": "customer@gmail.com",
+      "password": "123456",
+      "role": "customer",
+      "gender": "male",
+      "dob": "2005-06-16",
+      "city": "danang",
+      "address": "ngo 9, 23 Vo Nguyen Giap, ",
+      "favorites": [
+        "Football",
+        "Swimming"
+      ],
+      "id": "jbYQXUgC58g"
+    },
+    {
+      "fullname": "admin",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "role": "admin",
+      "gender": "male",
+      "dob": "2010-02-17",
+      "city": "hanoi",
+      "address": "Ngõ 3, Trần Duy Hưng",
+      "favorites": [
+        "Football"
+      ],
+      "id": "UC_ITVICfs0"
+    }
+  ],
+  "products": [
+    {
+      "id": "6853b2d4a1f9c82e1f9b1001",
+      "name": "Clean Code",
+      "price": 35.99,
+      "inStock": 20,
+      "categoryId": "6853b2d4a1f9c82e1f9a0001",
+      "images": [
+        "1.webp",
+        "2.webp"
+      ],
+      "continued": true
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9b1002",
+      "name": "The Pragmatic Programmer",
+      "price": 42.5,
+      "inStock": 15,
+      "categoryId": "6853b2d4a1f9c82e1f9a0001",
+      "images": [
+        "1.webp",
+        "2.webp"
+      ],
+      "continued": true
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9b1003",
+      "name": "Atomic Habits",
+      "price": 18.99,
+      "inStock": 30,
+      "categoryId": "6853b2d4a1f9c82e1f9a0002",
+      "images": [
+        "1.webp",
+        "2.webp"
+      ],
+      "continued": false 
+    },
+    {
+      "name": "Deep Works",
+      "price": 21.5,
+      "inStock": 12,
+      "categoryId": "6853b2d4a1f9c82e1f9a0002",
+      "id": "6853b2d4a1f9c82e1f9b1004",
+      "images": [
+        "1.webp",
+        "2.webp"
+      ],
+      "continued": true
+    },
+    {
+      "name": "Harry Potter and the Philosopher's Stone",
+      "price": 15.99,
+      "inStock": 25,
+      "categoryId": "6853b2d4a1f9c82e1f9a0003",
+      "id": "6853b2d4a1f9c82e1f9b1005",
+      "images": [
+        "1.webp",
+        "2.webp"
+      ],
+      "continued": true
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9b1006",
+      "name": "The Hobbit",
+      "price": 17.99,
+      "inStock": 18,
+      "categoryId": "6853b2d4a1f9c82e1f9a0003",
+      "images": [
+        "1.webp"
+      ],
+      "continued": false
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9b1007",
+      "name": "A Brief History of Time",
+      "price": 24.99,
+      "inStock": 10,
+      "categoryId": "6853b2d4a1f9c82e1f9a0004",
+      "images": [
+        "1.webp",
+        "2.webp"
+      ],
+      "continued": true
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9b1008",
+      "name": "Sapiens",
+      "price": 22.99,
+      "inStock": 14,
+      "categoryId": "6853b2d4a1f9c82e1f9a0004",
+      "images": [
+        "1.webp",
+        "2.webp"
+      ],
+      "continued": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "6853b2d4a1f9c82e1f9a0001",
+      "name": "Programming",
+      "description": "Books about software development and programming."
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9a0002",
+      "name": "Self Improvement",
+      "description": "Books to improve productivity and personal growth."
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9a0003",
+      "name": "Fantasy",
+      "description": "Fantasy novels and adventure stories."
+    },
+    {
+      "id": "6853b2d4a1f9c82e1f9a0004",
+      "name": "Science",
+      "description": "Books covering science, history, and technology."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

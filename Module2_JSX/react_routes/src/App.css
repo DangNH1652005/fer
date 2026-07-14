@@ -1,0 +1,7 @@
+.col, .col-md-9, .col-md-3 {
+  border: 1px solid blue;
+}
+
+.row {
+  margin-bottom: 5px;
+}

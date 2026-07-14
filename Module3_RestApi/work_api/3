@@ -1,0 +1,36 @@
+import axios from "axios";
+import { useEffect, useState } from "react"
+import { Col, Container, Form, Row } from "react-bootstrap"
+import Aside from "../templates/Aside"
+
+const Main = () => {
+  const [products, setProducts] = useState([]);
+
+  useEffect(() => {
+    const getProducts = async () => {
+      const result = await axios.get("http://localhost:3005/products/?continued=true");
+    }
+  }, [])
+
+  return (
+    <>
+      <Col md={9}>
+        <Container fluid>
+          <Row>
+            <Col md={{ span: 8, offset: 2 }}>
+              <Form.Group>
+                <Form.Control placeholder={"Enter product name"} />
+              </Form.Group>
+            </Col>
+          </Row>
+        </Container>
+      </Col>
+
+      <Col md={3}>
+        <Aside />
+      </Col>
+    </>
+  )
+}
+
+export default Main

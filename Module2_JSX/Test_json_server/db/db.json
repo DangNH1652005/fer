@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "name": "Harry Potter",
+      "age": 12,
+      "id": "sULiKDN1sXg"
+    },
+    {
+      "name": "",
+      "age": 0,
+      "id": "IoFfkYNRS0w"
+    },
+    {
+      "name": "",
+      "age": 0,
+      "id": "sviA8Ri_L1Q"
+    },
+    {
+      "name": "",
+      "age": 0,
+      "id": "v5Asp0akqEM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
